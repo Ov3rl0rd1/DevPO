@@ -1,0 +1,12 @@
+ProjectPath=/home/niko/GitProjects/DevPO/Task10/Task10/Task10.csproj
+TargetFramework=net10.0-android
+Configuration=Debug
+AndroidSdkDirectory=/opt/android-sdk
+_AndroidSdkDirectory=/opt/android-sdk/
+JavaSdkDirectory=/usr/lib/jvm/java-27-openjdk
+_JavaSdkDirectory=/usr/lib/jvm/java-27-openjdk/
+RuntimeIdentifiers=android-arm64
+android-x64
+MauiWorkloadVersion=10.0.110
+AndroidIncludeDebugSymbols=True
+DebugSymbols=true

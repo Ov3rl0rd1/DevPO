@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Dgalfa0fT6U=",
+  "success": true,
+  "projectFilePath": "/home/niko/GitProjects/DevPO/Task8/Task8.csproj",
+  "expectedPackageFiles": [
+    "/home/niko/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.13/microsoft.aspnetcore.app.ref.10.0.13.nupkg.sha512"
+  ],
+  "logs": []
+}
